@@ -1,6 +1,2 @@
-good morning all
-have a good day
-stay good
-college
-hello
+hello git
 
